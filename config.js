@@ -20,7 +20,7 @@ window.GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyNBS_xwyjpy
 window.WHATSAPP_COMMUNITIES = {
   Rafaela: {
     label: "Rafaela",
-    whatsappUrl: "https://chat.whatsapp.com/CT2ePc7lQmCAwsT53Dywy"
+    whatsappUrl: "https://chat.whatsapp.com/CT2ePc7lQMmCAwsT53DyWy"
   },
   Esperanza: {
     label: "Esperanza",
